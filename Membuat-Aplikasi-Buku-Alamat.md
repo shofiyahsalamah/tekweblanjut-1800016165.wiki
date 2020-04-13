@@ -20,4 +20,6 @@ Langkah-langkah pengerjaan:
 
 10. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam moduldan ketikkan seperti gambar dibawah ini
 
-11. 
+11.lalu buka file app.component.html dan memasukkan komponen MD kedalam file. dan ketikkan seperti berikut
+
+12
