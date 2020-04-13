@@ -1,0 +1,23 @@
+Langkah-langkah pengerjaan:
+
+1. langkah pertama kita harus memastikan sudah menginstal Angular
+
+2. lalu buka cmd untuk memulai pembuatan  folder projek dengan mengetikkan  ng new buku-alamat
+
+3. lalu setalh mengetikkan ng new buku-alamat, maka akan ada keluaran would you like to add Angular routing?. nah disitu kita pilih y yang berarti yes
+
+4. setelah itu akan muncul lagi keluaran yaitu "Which stylesheet format would you like to use?". disitu pilih css lalu enter
+
+5. lalu arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alammat
+
+6. lalu ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di browser
+
+7. dan langkah selanjutnya yaitu memasang template
+
+8. ketikka ng @angular/material di cmd
+
+9. lalu pilih indigo/pink dan enter
+
+10. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam moduldan ketikkan seperti gambar dibawah ini
+
+11. 
