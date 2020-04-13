@@ -59,6 +59,7 @@ Langkah-langkah pengerjaan:
 47. dan berikut adalah hasil dari setiap coding:
 
   APP.MODULE.TS
+
 ![image](https://user-images.githubusercontent.com/62321226/79145712-4d8b9000-7deb-11ea-9b33-ce26aa30621f.png)
 ![image](https://user-images.githubusercontent.com/62321226/79145719-53817100-7deb-11ea-843b-f44ceabf29fa.png)
 
@@ -91,13 +92,16 @@ Langkah-langkah pengerjaan:
 ![image](https://user-images.githubusercontent.com/62321226/79147685-89742480-7dee-11ea-9485-d98bdb09c3b9.png)
 
   API.SERVICE.TS
+
 ![image](https://user-images.githubusercontent.com/62321226/79147712-93962300-7dee-11ea-8319-b216fccf819a.png)
 
   API.PHP
+
 ![image](https://user-images.githubusercontent.com/62321226/79147743-9e50b800-7dee-11ea-9a6c-edf017420cab.png)
 ![image](https://user-images.githubusercontent.com/62321226/79147753-a4469900-7dee-11ea-8165-45bb3a7feb7c.png)
 
   DATABASE.PHP
+
 ![image](https://user-images.githubusercontent.com/62321226/79147772-ac063d80-7dee-11ea-9e8b-15a2a8ccde4b.png)
 
   Berikut adalah Hasil Pengerjaan
