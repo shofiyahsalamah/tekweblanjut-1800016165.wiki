@@ -59,48 +59,48 @@ Langkah-langkah pengerjaan:
 47. dan berikut adalah hasil dari setiap coding:
 
   APP.MODULE.TS
-  ![image](https://user-images.githubusercontent.com/62321226/79145712-4d8b9000-7deb-11ea-9b33-ce26aa30621f.png)
-  ![image](https://user-images.githubusercontent.com/62321226/79145719-53817100-7deb-11ea-843b-f44ceabf29fa.png)
+![image](https://user-images.githubusercontent.com/62321226/79145712-4d8b9000-7deb-11ea-9b33-ce26aa30621f.png)
+![image](https://user-images.githubusercontent.com/62321226/79145719-53817100-7deb-11ea-843b-f44ceabf29fa.png)
 
   APP.COMPONENT.HTML
-  ![image](https://user-images.githubusercontent.com/62321226/79145754-6005c980-7deb-11ea-8820-7e0ba1a33c52.png)
+![image](https://user-images.githubusercontent.com/62321226/79145754-6005c980-7deb-11ea-8820-7e0ba1a33c52.png)
 
   APP.COMPONENT.TS
-  ![image](https://user-images.githubusercontent.com/62321226/79145815-790e7a80-7deb-11ea-8a65-3da21791b0ad.png)
-  ![image](https://user-images.githubusercontent.com/62321226/79145842-8592d300-7deb-11ea-8a98-f557d609fba7.png)
+![image](https://user-images.githubusercontent.com/62321226/79145815-790e7a80-7deb-11ea-8a65-3da21791b0ad.png)
+![image](https://user-images.githubusercontent.com/62321226/79145842-8592d300-7deb-11ea-8a98-f557d609fba7.png)
 
   APP.COMPONENT.CSS
-  ![image](https://user-images.githubusercontent.com/62321226/79145871-90e5fe80-7deb-11ea-9fbc-25c695370084.png)
+![image](https://user-images.githubusercontent.com/62321226/79145871-90e5fe80-7deb-11ea-9fbc-25c695370084.png)
 
   TAMBAH-ALAMAT.COMPONENT.HTML
-  ![image](https://user-images.githubusercontent.com/62321226/79147551-503bb480-7dee-11ea-9fe4-82b9bd91b41a.png)
+![image](https://user-images.githubusercontent.com/62321226/79147551-503bb480-7dee-11ea-9fe4-82b9bd91b41a.png)
 
   TAMBAH-ALAMAT.COMPONENT.TS
-  ![image](https://user-images.githubusercontent.com/62321226/79147591-5e89d080-7dee-11ea-8a7c-5ca6a020f1c3.png)
+![image](https://user-images.githubusercontent.com/62321226/79147591-5e89d080-7dee-11ea-8a7c-5ca6a020f1c3.png)
 
   DETAIL-ALAMAT.COMPONENT.HTML
-  ![image](https://user-images.githubusercontent.com/62321226/79147614-68133880-7dee-11ea-822d-8f3a62e66f24.png)
+![image](https://user-images.githubusercontent.com/62321226/79147614-68133880-7dee-11ea-822d-8f3a62e66f24.png)
 
   DETAIL-ALAMAT.COMPONENT.TS
-  ![image](https://user-images.githubusercontent.com/62321226/79147644-75302780-7dee-11ea-8d09-8072bda2cbe3.png)
+![image](https://user-images.githubusercontent.com/62321226/79147644-75302780-7dee-11ea-8d09-8072bda2cbe3.png)
 
   DIALOG-KONFIRMASI.COMPONENT.HTML
-  ![image](https://user-images.githubusercontent.com/62321226/79147667-7f522600-7dee-11ea-8d23-3fad6d20613f.png)
+![image](https://user-images.githubusercontent.com/62321226/79147667-7f522600-7dee-11ea-8d23-3fad6d20613f.png)
 
   DIALOG-KONFIRMASI.COMPONENT.TS
-  ![image](https://user-images.githubusercontent.com/62321226/79147685-89742480-7dee-11ea-9485-d98bdb09c3b9.png)
+![image](https://user-images.githubusercontent.com/62321226/79147685-89742480-7dee-11ea-9485-d98bdb09c3b9.png)
 
   API.SERVICE.TS
-  ![image](https://user-images.githubusercontent.com/62321226/79147712-93962300-7dee-11ea-8319-b216fccf819a.png)
+![image](https://user-images.githubusercontent.com/62321226/79147712-93962300-7dee-11ea-8319-b216fccf819a.png)
 
   API.PHP
-  ![image](https://user-images.githubusercontent.com/62321226/79147743-9e50b800-7dee-11ea-9a6c-edf017420cab.png)
-  ![image](https://user-images.githubusercontent.com/62321226/79147753-a4469900-7dee-11ea-8165-45bb3a7feb7c.png)
+![image](https://user-images.githubusercontent.com/62321226/79147743-9e50b800-7dee-11ea-9a6c-edf017420cab.png)
+![image](https://user-images.githubusercontent.com/62321226/79147753-a4469900-7dee-11ea-8165-45bb3a7feb7c.png)
 
   DATABASE.PHP
-  ![image](https://user-images.githubusercontent.com/62321226/79147772-ac063d80-7dee-11ea-9e8b-15a2a8ccde4b.png)
+![image](https://user-images.githubusercontent.com/62321226/79147772-ac063d80-7dee-11ea-9e8b-15a2a8ccde4b.png)
 
-  Berikut adalah hasil pengerjaan
+  Berikut adalah Hasil Pengerjaan
 
 ![image](https://user-images.githubusercontent.com/62321226/79148638-005ded00-7df0-11ea-8e72-b7855f97d097.png)
 ![image](https://user-images.githubusercontent.com/62321226/79148678-1370bd00-7df0-11ea-9f8a-8acf4e89a31d.png)
