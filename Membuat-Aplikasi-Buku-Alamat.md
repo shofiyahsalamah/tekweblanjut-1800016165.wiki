@@ -1,51 +1,58 @@
 Langkah-langkah pengerjaan:
 
-1. langkah pertama kita harus memastikan sudah menginstal Angular
+1. langkah pertama kita harus memastikan sudah menginstal Angular di node js.
 
-2. lalu buka cmd untuk memulai pembuatan  folder projek dengan mengetikkan  ng new buku-alamat
-   ![image](https://user-images.githubusercontent.com/62321226/79117256-d89d6380-7db4-11ea-80ef-49bdf3e8e2f6.png)
+2. lalu buka cmd untuk memulai pembuatan  folder projek dengan mengetikkan  ng new buku-alamat.
+![image](https://user-images.githubusercontent.com/62321226/79117256-d89d6380-7db4-11ea-80ef-49bdf3e8e2f6.png)
 
 3. lalu setalh mengetikkan ng new buku-alamat, maka akan ada keluaran would you like to add Angular routing?. nah disitu 
-   kita pilih y yang berarti yes
-4. setelah itu akan muncul lagi keluaran yaitu "Which stylesheet format would you like to use?". disitu pilih css lalu enter
-5. lalu arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alammat
+   kita pilih y yang berarti yes.
+4. setelah itu akan muncul lagi keluaran yaitu "Which stylesheet format would you like to use?". disitu pilih css lalu enter.
+5. lalu arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alammat.
+6. lalu ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di browser.
 
-6. lalu ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di browser
 ![image](https://user-images.githubusercontent.com/62321226/79149886-0bb21800-7df2-11ea-91ee-bdbddf8f11a1.png)
 
-7. ketikka ng @angular/material di cmd
+7. ketikka ng @angular/material di cmd.
 
-8. lalu pilih indigo/pink dan enter
+![image](https://user-images.githubusercontent.com/62321226/79150781-87f92b00-7df3-11ea-927b-27fbba983eb1.png)
 
-9. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam modul
-10.lalu buka file app.component.html untuk Memasukkan komponen desain pada file tersebut
-12. lalu buka app.component.css untuk menambahkan css
-13. setelah itu ketikkan button pada app.module.ts, untuk menambahkan komponen button
-14. lalu  buka app.component.html untuk menambahkan button didalam toolbar
-15. lalu ke app.module.ts untuk menambahkan card, list, dan icon
-16. setelah itu desain card di bagian app.component.html. dan masukan gambar di src/assets dengan alamat yangs sesuai dan tambahkan gambar dengan nama avatar.png
-17. lalu tambahkan lagi css pada bagian app.component.css
-18. langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kdoe yang berbeda
-19. selanjutnya pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput
+8. lalu pilih indigo/pink dan enter.
+
+9. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam modul.
+10.lalu buka file app.component.html untuk Memasukkan komponen desain pada file tersebut.
+12. lalu buka app.component.css untuk menambahkan css.
+13. setelah itu ketikkan button pada app.module.ts, untuk menambahkan komponen button.
+14. lalu  buka app.component.html untuk menambahkan button didalam toolbar.
+15. lalu ke app.module.ts untuk menambahkan card, list, dan icon.
+16. setelah itu desain card di bagian app.component.html. dan masukan gambar di src/assets dengan alamat yang sesuai dan tambahkan gambar dengan nama avatar.png.
+17. lalu tambahkan lagi css pada bagian app.component.css.
+18. langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kdoe yang berbeda.
+19. selanjutnya pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput.
 20. setelah itu kembali ke cmd dengan untuk menambahkan komponent baru dengan perintah ng generate component tambah-alamat. dan akan menambahkan komponen baru yang secara otomatis, dan akan secara otomatis menambahkan kode baru pada app.module.ts.
-21. setelah itu tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts
-22. setelah itu buka file tambah-alamat.component.html dan membuat kode html
-23. lalu buka app.componenet.ts untuk menambahkan kode untuk menampilkan dialog
-24. lalu tambahkan perintah "click" pada app.component.html
-25. setlah itu kembali ke cmd dan ketikkan perintah ng generate component detail-alamat
-26. lalu buka file detail-alamat.component.html di sublime dan mengetikkan kode html
-27. setelah itu ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets
-28. lalu tambahkan tombol detail pada list menu yang ada di app.component.html
-29. kembali ke cmd dan menegtikkan perintah ng g c dialog-konfirmasi
-30. lalu buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog
+21. setelah itu tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts.
+22. setelah itu buka file tambah-alamat.component.html dan membuat kode html.
+23. lalu buka app.componenet.ts untuk menambahkan kode untuk menampilkan dialog.
+24. lalu tambahkan perintah "click" pada app.component.html.
+25. setelah itu kembali ke cmd dan ketikkan perintah ng generate component detail-alamat.
+
+26. lalu buka file detail-alamat.component.html di sublime dan mengetikkan kode html.
+27. setelah itu ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets.
+28. lalu tambahkan tombol detail pada list menu yang ada di app.component.html.
+29. kembali ke cmd dan menegtikkan perintah ng g c dialog-konfirmasi.
+
+30. lalu buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import 
+    DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog.
 31. selanjutnya tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
-32. dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi()
-33. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api
-34. lalu pasang http pada app.module.ts
-35. lalau ke cmd dan ketikan perintah  ng g service api
-36. lalu tuliskan kode dan fungsi pada api.service.ts
-37. setelah itu tambahkan kode pada file app.component.ts
+32. dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi().
+33. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api.
+34. lalu pasang http pada app.module.ts.
+35. lalau ke cmd dan ketikan perintah  ng g service api.
+
+36. lalu tuliskan kode dan fungsi pada api.service.ts.
+37. setelah itu tambahkan kode pada file app.component.ts.
 38. untuk mengecek status rest-api ketikkan sebagai berikut, jika sudah terhubung maka akan ada output ok
+
 39. langkah selanjutnya yaitu buka pada browser dengan alamat  localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalau mebuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
 ![image](https://user-images.githubusercontent.com/62321226/79149926-1c628e00-7df2-11ea-8ea8-63773709b5b9.png)
 
@@ -116,6 +123,9 @@ Langkah-langkah pengerjaan:
 
 MENDISTRIBUSIKAN APLIKASI KE WEBSITE
 1. pertama ke cmd dan ketikkan peritan ng build --base-href ./
+
+![image](https://user-images.githubusercontent.com/62321226/79150753-7ca5ff80-7df3-11ea-8bc7-682fe1d3f237.png)
+
 2. dan akan terbuat folder dist pada folder buku-alamat tadi
 3. lalu Pindahkan isi folder tersebut pada folder htdocs pada Xampp, dan rename dengan buku-alamat
 4. lalu akses melalui browser dengan mengetikkan localhost/buku-alamat
