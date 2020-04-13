@@ -57,6 +57,7 @@ Langkah-langkah pengerjaan:
 48. selanjutnya adalah menyesuaikan kode pada app.component.ts dan tambah-alamat ccomponent.ts
 48. selnjutnya adalah membuat fungsi penghapusan data. yang pertama perlu memodifikasi kode pada app.component.ts
 47. dan berikut adalah hasil dari setiap coding:
+
   APP.MODULE.TS
   ![image](https://user-images.githubusercontent.com/62321226/79145712-4d8b9000-7deb-11ea-9b33-ce26aa30621f.png)
   ![image](https://user-images.githubusercontent.com/62321226/79145719-53817100-7deb-11ea-843b-f44ceabf29fa.png)
@@ -101,9 +102,15 @@ Langkah-langkah pengerjaan:
 
   Berikut adalah hasil pengerjaan
 
+![image](https://user-images.githubusercontent.com/62321226/79148638-005ded00-7df0-11ea-8e72-b7855f97d097.png)
+![image](https://user-images.githubusercontent.com/62321226/79148678-1370bd00-7df0-11ea-9f8a-8acf4e89a31d.png)
+![image](https://user-images.githubusercontent.com/62321226/79148708-24b9c980-7df0-11ea-97b6-685dadb936bd.png)
+
 MENDISTRIBUSIKAN APLIKASI KE WEBSITE
 1. pertama ke cmd dan ketikkan peritan ng build --base-href ./
 2. dan akan terbuat folder dist pada folder buku-alamat tadi
 3. lalu Pindahkan isi folder tersebut pada folder htdocs pada Xampp, dan rename dengan buku-alamat
 4. lalu akses melalui browser dengan mengetikkan localhost/buku-alamat
 5. berikut adalah hasilnya 
+
+![image](https://user-images.githubusercontent.com/62321226/79148773-4450f200-7df0-11ea-8bb3-401c397cb2a2.png)
