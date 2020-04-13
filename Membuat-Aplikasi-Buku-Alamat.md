@@ -11,6 +11,7 @@ Langkah-langkah pengerjaan:
 5. lalu arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alammat
 
 6. lalu ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di browser
+![image](https://user-images.githubusercontent.com/62321226/79149886-0bb21800-7df2-11ea-91ee-bdbddf8f11a1.png)
 
 7. ketikka ng @angular/material di cmd
 
@@ -46,7 +47,10 @@ Langkah-langkah pengerjaan:
 37. setelah itu tambahkan kode pada file app.component.ts
 38. untuk mengecek status rest-api ketikkan sebagai berikut, jika sudah terhubung maka akan ada output ok
 39. langkah selanjutnya yaitu buka pada browser dengan alamat  localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalau mebuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
+![image](https://user-images.githubusercontent.com/62321226/79149926-1c628e00-7df2-11ea-8ea8-63773709b5b9.png)
+
 40. lalu ke bagial sql dan ketikkan INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+![image](https://user-images.githubusercontent.com/62321226/79149943-22f10580-7df2-11ea-83cf-3d69333ac87e.png)
 41. setelah itu buka file database.php di sublime dan pada atribut database isikan dengan buku_selanalamat
 42. selanjutnya ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kdoe yang berbeda
 43. selanjutnya adalah menambahkan data baru. dimulai dengan sesuaikan kode pada api.service.ts, tambah-alamat.component.html dan tambah-alamat.component.ts
