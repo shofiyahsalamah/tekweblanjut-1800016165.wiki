@@ -3,9 +3,10 @@ Langkah-langkah pengerjaan:
 1. langkah pertama kita harus memastikan sudah menginstal Angular di node js.
 
 2. lalu buka cmd untuk memulai pembuatan  folder projek dengan mengetikkan  ng new buku-alamat.
+
 ![image](https://user-images.githubusercontent.com/62321226/79117256-d89d6380-7db4-11ea-80ef-49bdf3e8e2f6.png)
 
-3. lalu setalh mengetikkan ng new buku-alamat, maka akan ada keluaran would you like to add Angular routing?. nah disitu 
+3. lalu setelah mengetikkan ng new buku-alamat, maka akan ada keluaran would you like to add Angular routing?. nah disitu 
    kita pilih y yang berarti yes.
 4. setelah itu akan muncul lagi keluaran yaitu "Which stylesheet format would you like to use?". disitu pilih css lalu enter.
 5. lalu arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alammat.
@@ -20,6 +21,7 @@ Langkah-langkah pengerjaan:
 8. lalu pilih indigo/pink dan enter.
 
 9. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam modul.
+
 10.lalu buka file app.component.html untuk Memasukkan komponen desain pada file tersebut.
 12. lalu buka app.component.css untuk menambahkan css.
 13. setelah itu ketikkan button pada app.module.ts, untuk menambahkan komponen button.
@@ -46,15 +48,18 @@ Langkah-langkah pengerjaan:
 31. selanjutnya tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
 32. dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi().
 33. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api.
+
 ![image](https://user-images.githubusercontent.com/62321226/79151742-30f45580-7df5-11ea-94f3-309ba2f5d41a.png)
 
 34. lalu pasang http pada app.module.ts.
 35. lalau ke cmd dan ketikan perintah  ng g service api.
+
 ![image](https://user-images.githubusercontent.com/62321226/79151776-42d5f880-7df5-11ea-892b-ffebbc4d8812.png)
 
 36. lalu tuliskan kode dan fungsi pada api.service.ts.
 37. setelah itu tambahkan kode pada file app.component.ts.
 38. untuk mengecek status rest-api ketikkan sebagai berikut, jika sudah terhubung maka akan ada output ok
+
 ![image](https://user-images.githubusercontent.com/62321226/79151935-8d577500-7df5-11ea-91b0-17e2b259d94f.png)
 
 39. langkah selanjutnya yaitu buka pada browser dengan alamat  localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalau mebuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
