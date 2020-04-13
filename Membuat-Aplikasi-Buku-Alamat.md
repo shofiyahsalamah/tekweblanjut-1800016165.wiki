@@ -12,14 +12,54 @@ Langkah-langkah pengerjaan:
 
 6. lalu ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di browser
 
-7. dan langkah selanjutnya yaitu memasang template
+7. ketikka ng @angular/material di cmd
 
-8. ketikka ng @angular/material di cmd
+8. lalu pilih indigo/pink dan enter
 
-9. lalu pilih indigo/pink dan enter
-
-10. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam moduldan ketikkan seperti gambar dibawah ini
-
-11.lalu buka file app.component.html dan memasukkan komponen MD kedalam file. dan ketikkan seperti berikut
-
-12
+9. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam modul
+10.lalu buka file app.component.html untuk Memasukkan komponen desain pada file tersebut
+12. lalu buka app.component.css untuk menambahkan css
+13. setelah itu ketikkan button pada app.module.ts, untuk menambahkan komponen button
+14. lalu  buka app.component.html untuk menambahkan button didalam toolbar
+15. lalu ke app.module.ts untuk menambahkan card, list, dan icon
+16. setelah itu desain card di bagian app.component.html. dan masukan gambar di src/assets dengan alamat yangs sesuai dan tambahkan gambar dengan nama avatar.png
+17. lalu tambahkan lagi css pada bagian app.component.css
+18. langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kdoe yang berbeda
+19. selanjutnya pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput
+20. setelah itu kembali ke cmd dengan untuk menambahkan komponent baru dengan perintah ng generate component tambah-alamat. dan akan menambahkan komponen baru yang secara otomatis, dan akan secara otomatis menambahkan kode baru pada app.module.ts.
+21. setelah itu tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts
+22. setelah itu buka file tambah-alamat.component.html dan membuat kode html
+23. lalu buka app.componenet.ts untuk menambahkan kode untuk menampilkan dialog
+24. lalu tambahkan perintah "click" pada app.component.html
+25. setlah itu kembali ke cmd dan ketikkan perintah ng generate component detail-alamat
+26. lalu buka file detail-alamat.component.html di sublime dan mengetikkan kode html
+27. setelah itu ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets
+28. lalu tambahkan tombol detail pada list menu yang ada di app.component.html
+29. kembali ke cmd dan menegtikkan perintah ng g c dialog-konfirmasi
+30. lalu buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog
+31. selanjutnya tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+32. dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi()
+33. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api
+34. lalu pasang http pada app.module.ts
+35. lalau ke cmd dan ketikan perintah  ng g service api
+36. lalu tuliskan kode dan fungsi pada api.service.ts
+37. setelah itu tambahkan kode pada file app.component.ts
+38. untuk mengecek status rest-api ketikkan sebagai berikut, jika sudah terhubung maka akan ada output ok
+39. langkah selanjutnya yaitu buka pada browser dengan alamat  localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalau mebuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
+40. lalu ke bagial sql dan ketikkan INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+41. setelah itu buka file database.php di sublime dan pada atribut database isikan dengan buku_selanalamat
+42. selanjutnya ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kdoe yang berbeda
+43. selanjutnya adalah menambahkan data baru. dimulai dengan sesuaikan kode pada api.service.ts, tambah-alamat.component.html dan tambah-alamat.component.ts
+44. lalu buka app.module.ts dan tambahkan form
+45. lalu buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat pembaharuan
+46. lalu pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode
+47. selanjutnya buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi hapus
+48. selanjutnya adalah menyesuaikan kode pada app.component.ts dan tambah-alamat ccomponent.ts
+48. selnjutnya adalah membuat fungsi penghapusan data. yang pertama perlu memodifikasi kode pada app.component.ts
+47. dan berikut adalah hasil dari setiap coding
+MENDISTRIBUSIKAN APLIKASI KE WEBSITE
+1. pertama ke cmd dan ketikkan peritan ng build --base-href ./
+2. dan akan terbuat folder dist pada folder buku-alamat tadi
+3. lalu Pindahkan isi folder tersebut pada folder htdocs pada Xampp, dan rename dengan buku-alamat
+4. lalu akses melalui browser dengan mengetikkan localhost/buku-alamat
+5. berikut adalah ahsilnya 
