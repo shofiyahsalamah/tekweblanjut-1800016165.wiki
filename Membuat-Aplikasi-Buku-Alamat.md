@@ -56,10 +56,16 @@ Langkah-langkah pengerjaan:
 47. selanjutnya buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi hapus
 48. selanjutnya adalah menyesuaikan kode pada app.component.ts dan tambah-alamat ccomponent.ts
 48. selnjutnya adalah membuat fungsi penghapusan data. yang pertama perlu memodifikasi kode pada app.component.ts
-47. dan berikut adalah hasil dari setiap coding
+47. dan berikut adalah hasil dari setiap coding:
+  APP.MODULE.TS
+  
+  APP.COMPONENT.HTML
+  APP.COMPONENT.TS
+APP.COMPONENT.CSS
+
 MENDISTRIBUSIKAN APLIKASI KE WEBSITE
 1. pertama ke cmd dan ketikkan peritan ng build --base-href ./
 2. dan akan terbuat folder dist pada folder buku-alamat tadi
 3. lalu Pindahkan isi folder tersebut pada folder htdocs pada Xampp, dan rename dengan buku-alamat
 4. lalu akses melalui browser dengan mengetikkan localhost/buku-alamat
-5. berikut adalah ahsilnya 
+5. berikut adalah hasilnya 
