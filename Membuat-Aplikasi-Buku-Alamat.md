@@ -58,10 +58,28 @@ Langkah-langkah pengerjaan:
 48. selnjutnya adalah membuat fungsi penghapusan data. yang pertama perlu memodifikasi kode pada app.component.ts
 47. dan berikut adalah hasil dari setiap coding:
   APP.MODULE.TS
-  
+  ![image](https://user-images.githubusercontent.com/62321226/79145712-4d8b9000-7deb-11ea-9b33-ce26aa30621f.png)
+![image](https://user-images.githubusercontent.com/62321226/79145719-53817100-7deb-11ea-843b-f44ceabf29fa.png)
+
+
+
+
   APP.COMPONENT.HTML
+![image](https://user-images.githubusercontent.com/62321226/79145754-6005c980-7deb-11ea-8820-7e0ba1a33c52.png)
   APP.COMPONENT.TS
+![image](https://user-images.githubusercontent.com/62321226/79145815-790e7a80-7deb-11ea-8a65-3da21791b0ad.png)
+![image](https://user-images.githubusercontent.com/62321226/79145842-8592d300-7deb-11ea-8a98-f557d609fba7.png)
 APP.COMPONENT.CSS
+![image](https://user-images.githubusercontent.com/62321226/79145871-90e5fe80-7deb-11ea-9fbc-25c695370084.png)
+TAMBAH-ALAMAT.COMPONENT.HTML
+TAMBAH-ALAMAT.COMPONENT.TS
+DETAIL-ALAMAT.COMPONENT.HTML
+DETAIL-ALAMAT.COMPONENT.TS
+DIALOG-KONFIRMASI.COMPONENT.HTML
+DIALOG-KONFIRMASI.COMPONENT.TS
+API.SERVICE.TS
+API.PHP
+DATABASE.PHP
 
 MENDISTRIBUSIKAN APLIKASI KE WEBSITE
 1. pertama ke cmd dan ketikkan peritan ng build --base-href ./
