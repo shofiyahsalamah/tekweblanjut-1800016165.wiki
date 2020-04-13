@@ -46,12 +46,16 @@ Langkah-langkah pengerjaan:
 31. selanjutnya tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
 32. dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi().
 33. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api.
+![image](https://user-images.githubusercontent.com/62321226/79151742-30f45580-7df5-11ea-94f3-309ba2f5d41a.png)
+
 34. lalu pasang http pada app.module.ts.
 35. lalau ke cmd dan ketikan perintah  ng g service api.
+![image](https://user-images.githubusercontent.com/62321226/79151776-42d5f880-7df5-11ea-892b-ffebbc4d8812.png)
 
 36. lalu tuliskan kode dan fungsi pada api.service.ts.
 37. setelah itu tambahkan kode pada file app.component.ts.
 38. untuk mengecek status rest-api ketikkan sebagai berikut, jika sudah terhubung maka akan ada output ok
+![image](https://user-images.githubusercontent.com/62321226/79151935-8d577500-7df5-11ea-91b0-17e2b259d94f.png)
 
 39. langkah selanjutnya yaitu buka pada browser dengan alamat  localhost/phpmyadmin untuk membuat database. dan buat database dengan nama database yaitu buku-alamat, lalau mebuat table dengan nama table alamat dengan kolom yang berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
 ![image](https://user-images.githubusercontent.com/62321226/79149926-1c628e00-7df2-11ea-8ea8-63773709b5b9.png)
