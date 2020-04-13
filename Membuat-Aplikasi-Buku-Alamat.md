@@ -1,3 +1,7 @@
+NAMA: SHOFIYAH SALAMAH
+NIM: 1800016165
+KELAS: C
+
 Langkah-langkah pengerjaan:
 
 1. langkah pertama kita harus memastikan sudah menginstal Angular di node js.
