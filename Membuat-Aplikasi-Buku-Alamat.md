@@ -10,7 +10,7 @@ Langkah-langkah pengerjaan:
 
 2. lalu buka cmd untuk memulai pembuatan  folder projek dengan mengetikkan  ng new buku-alamat.
 
-![image](https://user-images.githubusercontent.com/62321226/79117256-d89d6380-7db4-11ea-80ef-49bdf3e8e2f6.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79117256-d89d6380-7db4-11ea-80ef-49bdf3e8e2f6.png)
 
 3. lalu setelah mengetikkan ng new buku-alamat, maka akan ada keluaran would you like to add Angular routing?. nah disitu 
    kita pilih y yang berarti yes.
@@ -23,11 +23,11 @@ Langkah-langkah pengerjaan:
 6. lalu ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di 
    browser.
 
-![image](https://user-images.githubusercontent.com/62321226/79149886-0bb21800-7df2-11ea-91ee-bdbddf8f11a1.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79149886-0bb21800-7df2-11ea-91ee-bdbddf8f11a1.png)
 
 7. ketikka ng @angular/material di cmd.
 
-![image](https://user-images.githubusercontent.com/62321226/79150781-87f92b00-7df3-11ea-927b-27fbba983eb1.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79150781-87f92b00-7df3-11ea-927b-27fbba983eb1.png)
 
 8. lalu pilih indigo/pink dan enter.
 
@@ -54,95 +54,95 @@ Langkah-langkah pengerjaan:
 
 18. selanjutnya pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput.
 
-29. setelah itu kembali ke cmd untuk menambahkan komponent baru dengan perintah ng generate component tambah-alamat. dan 
+19. setelah itu kembali ke cmd untuk menambahkan komponent baru dengan perintah ng generate component tambah-alamat. dan 
     akan menambahkan komponen baru yang secara otomatis, dan akan secara otomatis menambahkan kode baru pada 
     app.module.ts.
 
-![image](https://user-images.githubusercontent.com/62321226/79205565-4fdfff80-7e68-11ea-81ee-e1c8057d03d7.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79205565-4fdfff80-7e68-11ea-81ee-e1c8057d03d7.png)
 
-21. setelah itu tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts.
+20. setelah itu tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts.
 
-22. setelah itu buka file tambah-alamat.component.html dan membuat kode html.
+21. setelah itu buka file tambah-alamat.component.html dan membuat kode html.
 
-23. lalu buka app.componenet.ts untuk menambahkan kode untuk menampilkan dialog.
+22. lalu buka app.componenet.ts untuk menambahkan kode untuk menampilkan dialog.
 
-24. lalu tambahkan perintah "click" pada app.component.html.
+23. lalu tambahkan perintah "click" pada app.component.html.
 
-25. setelah itu kembali ke cmd dan ketikkan perintah ng generate component detail-alamat.
+24. setelah itu kembali ke cmd dan ketikkan perintah ng generate component detail-alamat.
 
-![image](https://user-images.githubusercontent.com/62321226/79205620-61290c00-7e68-11ea-87cd-b0b8391eb7de.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79205620-61290c00-7e68-11ea-87cd-b0b8391eb7de.png)
 
-26. lalu buka file detail-alamat.component.html di sublime dan mengetikkan kode html.
+25. lalu buka file detail-alamat.component.html di sublime dan mengetikkan kode html.
 
-27. setelah itu ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets.
+26. setelah itu ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets.
 
-28. lalu tambahkan tombol detail pada list menu yang ada di app.component.html.
+27. lalu tambahkan tombol detail pada list menu yang ada di app.component.html.
 
-29. kembali ke cmd dan menegtikkan perintah ng g c dialog-konfirmasi.
+28. kembali ke cmd dan menegtikkan perintah ng g c dialog-konfirmasi.
 
-![image](https://user-images.githubusercontent.com/62321226/79205642-69814700-7e68-11ea-8683-95f7e798325d.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79205642-69814700-7e68-11ea-8683-95f7e798325d.png)
 
-30. lalu buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import 
+29. lalu buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import 
     DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog.
 
-31. selanjutnya tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+30. selanjutnya tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
 
-32. dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi().
+31. dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi().
 
-33. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada 
+32. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada 
     folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api.
 
-![image](https://user-images.githubusercontent.com/62321226/79151742-30f45580-7df5-11ea-94f3-309ba2f5d41a.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79151742-30f45580-7df5-11ea-94f3-309ba2f5d41a.png)
 
-34. lalu pasang http pada app.module.ts.
+33. lalu pasang http pada app.module.ts.
 
-35. lalau ke cmd dan ketikan perintah  ng g service api.
+34. lalau ke cmd dan ketikan perintah  ng g service api.
 
-![image](https://user-images.githubusercontent.com/62321226/79151776-42d5f880-7df5-11ea-892b-ffebbc4d8812.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79151776-42d5f880-7df5-11ea-892b-ffebbc4d8812.png)
 
-36. lalu tuliskan kode dan fungsi pada api.service.ts.
+35. lalu tuliskan kode dan fungsi pada api.service.ts.
 
-37. setelah itu tambahkan kode pada file app.component.ts.
+36. setelah itu tambahkan kode pada file app.component.ts.
 
-38. untuk mengecek status rest-api ketikkan sebagai berikut, jika sudah terhubung maka akan ada output ok
+37. untuk mengecek status rest-api ketikkan sebagai berikut, jika sudah terhubung maka akan ada output ok
 
-![image](https://user-images.githubusercontent.com/62321226/79151935-8d577500-7df5-11ea-91b0-17e2b259d94f.png)
+   ![image](https://user-images.githubusercontent.com/62321226/79151935-8d577500-7df5-11ea-91b0-17e2b259d94f.png)
 
-39. langkah selanjutnya yaitu buka pada browser dengan alamat  localhost/phpmyadmin untuk membuat database. dan buat 
+38. langkah selanjutnya yaitu buka pada browser dengan alamat  localhost/phpmyadmin untuk membuat database. dan buat 
     database dengan nama database yaitu buku-alamat, lalau mebuat table dengan nama table alamat dengan kolom yang 
     berisikan (id, nama, hp, email, alamat, kota, propinsi, dan kode pos)
 
-![image](https://user-images.githubusercontent.com/62321226/79149926-1c628e00-7df2-11ea-8ea8-63773709b5b9.png)
+    ![image](https://user-images.githubusercontent.com/62321226/79149926-1c628e00-7df2-11ea-8ea8-63773709b5b9.png)
 
-40. lalu ke bagial sql dan ketikkan INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, 
+39. lalu ke bagial sql dan ketikkan INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, 
     `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 
     Umbulharjo', 'Yogyakarta', 'DIY','23456');
 
-![image](https://user-images.githubusercontent.com/62321226/79149943-22f10580-7df2-11ea-83cf-3d69333ac87e.png)
+    ![image](https://user-images.githubusercontent.com/62321226/79149943-22f10580-7df2-11ea-83cf-3d69333ac87e.png)
 
-41. setelah itu buka file database.php di sublime dan pada atribut database isikan dengan buku_alamat
+40. setelah itu buka file database.php di sublime dan pada atribut database isikan dengan buku_alamat
 
-42. selanjutnya ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kdoe yang berbeda
+41. selanjutnya ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kode yang berbeda
 
-43. selanjutnya adalah menambahkan data baru. dimulai dengan sesuaikan kode pada api.service.ts, tambah- 
+42. selanjutnya adalah menambahkan data baru. dimulai dengan sesuaikan kode pada api.service.ts, tambah- 
     alamat.component.html dan tambah-alamat.component.ts
 
-44. lalu buka app.module.ts dan tambahkan form
+43. lalu buka app.module.ts dan tambahkan form.
 
-45. lalu buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat 
+44. lalu buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat 
     pembaharuan. 
 
-46. lalu pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka 
+45. lalu pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka 
     app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode.
 
-47. selanjutnya buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi 
+46. selanjutnya buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi 
     hapus.
 
-48. selanjutnya adalah menyesuaikan kode pada app.component.ts dan tambah-alamat ccomponent.ts.
+47. selanjutnya adalah menyesuaikan kode pada app.component.ts dan tambah-alamat ccomponent.ts.
 
 48. selnjutnya adalah membuat fungsi penghapusan data. yang pertama perlu memodifikasi kode pada app.component.ts.
 
-47. dan berikut adalah hasil dari setiap coding:
+49. dan berikut adalah hasil dari setiap coding:
 
   APP.MODULE.TS
 
@@ -150,31 +150,41 @@ Langkah-langkah pengerjaan:
 ![image](https://user-images.githubusercontent.com/62321226/79145719-53817100-7deb-11ea-843b-f44ceabf29fa.png)
 
   APP.COMPONENT.HTML
+
 ![image](https://user-images.githubusercontent.com/62321226/79145754-6005c980-7deb-11ea-8820-7e0ba1a33c52.png)
 
   APP.COMPONENT.TS
+
 ![image](https://user-images.githubusercontent.com/62321226/79145815-790e7a80-7deb-11ea-8a65-3da21791b0ad.png)
 ![image](https://user-images.githubusercontent.com/62321226/79145842-8592d300-7deb-11ea-8a98-f557d609fba7.png)
 
   APP.COMPONENT.CSS
+
+
 ![image](https://user-images.githubusercontent.com/62321226/79145871-90e5fe80-7deb-11ea-9fbc-25c695370084.png)
 
   TAMBAH-ALAMAT.COMPONENT.HTML
+
 ![image](https://user-images.githubusercontent.com/62321226/79147551-503bb480-7dee-11ea-9fe4-82b9bd91b41a.png)
 
   TAMBAH-ALAMAT.COMPONENT.TS
+
 ![image](https://user-images.githubusercontent.com/62321226/79147591-5e89d080-7dee-11ea-8a7c-5ca6a020f1c3.png)
 
   DETAIL-ALAMAT.COMPONENT.HTML
+
 ![image](https://user-images.githubusercontent.com/62321226/79147614-68133880-7dee-11ea-822d-8f3a62e66f24.png)
 
   DETAIL-ALAMAT.COMPONENT.TS
+
 ![image](https://user-images.githubusercontent.com/62321226/79147644-75302780-7dee-11ea-8d09-8072bda2cbe3.png)
 
   DIALOG-KONFIRMASI.COMPONENT.HTML
+
 ![image](https://user-images.githubusercontent.com/62321226/79147667-7f522600-7dee-11ea-8d23-3fad6d20613f.png)
 
   DIALOG-KONFIRMASI.COMPONENT.TS
+
 ![image](https://user-images.githubusercontent.com/62321226/79147685-89742480-7dee-11ea-9485-d98bdb09c3b9.png)
 
   API.SERVICE.TS
@@ -197,6 +207,7 @@ Langkah-langkah pengerjaan:
 ![image](https://user-images.githubusercontent.com/62321226/79148708-24b9c980-7df0-11ea-97b6-685dadb936bd.png)
 
 MENDISTRIBUSIKAN APLIKASI KE WEBSITE
+
 1. pertama ke cmd dan ketikkan peritan ng build --base-href ./
 
 ![image](https://user-images.githubusercontent.com/62321226/79150753-7ca5ff80-7df3-11ea-8bc7-682fe1d3f237.png)
