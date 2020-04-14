@@ -58,6 +58,8 @@ Langkah-langkah pengerjaan:
     akan menambahkan komponen baru yang secara otomatis, dan akan secara otomatis menambahkan kode baru pada 
     app.module.ts.
 
+![image](https://user-images.githubusercontent.com/62321226/79205565-4fdfff80-7e68-11ea-81ee-e1c8057d03d7.png)
+
 21. setelah itu tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts.
 
 22. setelah itu buka file tambah-alamat.component.html dan membuat kode html.
@@ -68,6 +70,8 @@ Langkah-langkah pengerjaan:
 
 25. setelah itu kembali ke cmd dan ketikkan perintah ng generate component detail-alamat.
 
+![image](https://user-images.githubusercontent.com/62321226/79205620-61290c00-7e68-11ea-87cd-b0b8391eb7de.png)
+
 26. lalu buka file detail-alamat.component.html di sublime dan mengetikkan kode html.
 
 27. setelah itu ke app.module.ts dan tambahkkan detailAlamatComponent pada entryComponenets.
@@ -75,6 +79,8 @@ Langkah-langkah pengerjaan:
 28. lalu tambahkan tombol detail pada list menu yang ada di app.component.html.
 
 29. kembali ke cmd dan menegtikkan perintah ng g c dialog-konfirmasi.
+
+![image](https://user-images.githubusercontent.com/62321226/79205642-69814700-7e68-11ea-8683-95f7e798325d.png)
 
 30. lalu buka file app.module.ts dan pada entryComponent tambahkan atributDialogKonfirmasi, lalu import 
     DialogKonfirmasiComponent pada app.component, dan tambahkan fungsi untuk menampilkan dialog.
