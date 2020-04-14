@@ -1,10 +1,12 @@
 NAMA: SHOFIYAH SALAMAH
+
 NIM: 1800016165
+
 KELAS: C
 
 Langkah-langkah pengerjaan:
 
-1. langkah pertama kita harus memastikan sudah menginstal Angular di node js.
+1. langkah pertama kita harus memastikan sudah menginstal Angular pada node js.
 
 2. lalu buka cmd untuk memulai pembuatan  folder projek dengan mengetikkan  ng new buku-alamat.
 
@@ -12,9 +14,14 @@ Langkah-langkah pengerjaan:
 
 3. lalu setelah mengetikkan ng new buku-alamat, maka akan ada keluaran would you like to add Angular routing?. nah disitu 
    kita pilih y yang berarti yes.
-4. setelah itu akan muncul lagi keluaran yaitu "Which stylesheet format would you like to use?". disitu pilih css lalu enter.
-5. lalu arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alammat.
-6. lalu ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di browser.
+
+4. setelah itu akan muncul lagi keluaran yaitu "Which stylesheet format would you like to use?". disitu pilih css lalu 
+   enter.
+
+5. lalu arahkan terminal ke folder yang telah dibuat tadi dengan perintah cd buku-alamat.
+
+6. lalu ketikkan perintah ng serve, dan tunggu hingga muncul "compiled successfully", setelah itu buka localhost: 4200 di 
+   browser.
 
 ![image](https://user-images.githubusercontent.com/62321226/79149886-0bb21800-7df2-11ea-91ee-bdbddf8f11a1.png)
 
@@ -24,27 +31,32 @@ Langkah-langkah pengerjaan:
 
 8. lalu pilih indigo/pink dan enter.
 
-9. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam modul.
+9. setelah itu buka aplikasi sublime dan open file app.module.ts untuk Memasukkan modul komponen Material Desain kedalam 
+   modul.
 
 10.lalu buka file app.component.html untuk Memasukkan komponen desain pada file tersebut.
 
-12. lalu buka app.component.css untuk menambahkan css.
+11. lalu buka app.component.css untuk menambahkan css.
 
-13. setelah itu ketikkan button pada app.module.ts, untuk menambahkan komponen button.
+12. setelah itu ketikkan button pada app.module.ts, untuk menambahkan komponen button.
 
-14. lalu  buka app.component.html untuk menambahkan button didalam toolbar.
+13. lalu  buka app.component.html untuk menambahkan button didalam toolbar.
 
-15. lalu ke app.module.ts untuk menambahkan card, list, dan icon.
+14. lalu ke app.module.ts untuk menambahkan card, list, dan icon.
 
-16. setelah itu desain card di bagian app.component.html. dan masukan gambar di src/assets dengan alamat yang sesuai dan tambahkan gambar dengan nama avatar.png.
+15. setelah itu desain card di bagian app.component.html. dan masukan gambar di src/assets dan sesuaikan alamatnya, lalu 
+    tambahkan gambar dengan nama avatar.png.
 
-17. lalu tambahkan lagi css pada bagian app.component.css.
+16. lalu tambahkan lagi css pada bagian app.component.css.
 
-18. langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, dengan kdoe yang berbeda.
+17. langkah selanjutnya yaitu membuat list menu dengan menambahkan kode pada app.module.ts dan pada app.module.html, 
+    dengan kdoe yang berbeda.
 
-19. selanjutnya pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput.
+18. selanjutnya pada file app.module.ts tambahkan modul MatDialog, MatFormField, dan MatInput.
 
-20. setelah itu kembali ke cmd dengan untuk menambahkan komponent baru dengan perintah ng generate component tambah-alamat. dan akan menambahkan komponen baru yang secara otomatis, dan akan secara otomatis menambahkan kode baru pada app.module.ts.
+29. setelah itu kembali ke cmd untuk menambahkan komponent baru dengan perintah ng generate component tambah-alamat. dan 
+    akan menambahkan komponen baru yang secara otomatis, dan akan secara otomatis menambahkan kode baru pada 
+    app.module.ts.
 
 21. setelah itu tambahkan komponen pada atribut entryComponents yang ada pada app.modue.ts.
 
@@ -71,7 +83,8 @@ Langkah-langkah pengerjaan:
 
 32. dan pada dialog-konfirmasi.ts tambahkan fungsi konfirmasi().
 
-33. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api.
+33. langkah selanjutnya jalankan apache dan mysql pada xampp, lalu pindahkan file aplikasi yang telah di download pada 
+    folder htdocs yang di xampp dan jangan lupa untuk di ekstrak. lalu rename menjadi rest-api.
 
 ![image](https://user-images.githubusercontent.com/62321226/79151742-30f45580-7df5-11ea-94f3-309ba2f5d41a.png)
 
@@ -105,16 +118,19 @@ Langkah-langkah pengerjaan:
 
 42. selanjutnya ubah kode pada api.service.ts, app.component.ts, dan app.component.html, dengan kdoe yang berbeda
 
-43. selanjutnya adalah menambahkan data baru. dimulai dengan sesuaikan kode pada api.service.ts, tambah-alamat.component.html dan tambah-alamat.component.ts
+43. selanjutnya adalah menambahkan data baru. dimulai dengan sesuaikan kode pada api.service.ts, tambah- 
+    alamat.component.html dan tambah-alamat.component.ts
 
 44. lalu buka app.module.ts dan tambahkan form
 
-45. lalu buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat pembaharuan. 
+45. lalu buka file app.component.ts dan sesuaikan kode untuk membuat data secara otomatis diperbarui ketika terdapat 
+    pembaharuan. 
 
 46. lalu pada file app.component.html sesuaiakan trigger pada tombol yang membuka dialog detail, dan buka 
-app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode.
+    app.component.ts, detail-alamat.component.ts, dan detail-alamat.componenet.html untuk menyesuaikan kode.
 
-47. selanjutnya buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi hapus.
+47. selanjutnya buka file app.component.html dan tambahkan parameter item pada edit alamat, dan item.id pada konfirmasi 
+    hapus.
 
 48. selanjutnya adalah menyesuaikan kode pada app.component.ts dan tambah-alamat ccomponent.ts.
 
@@ -180,8 +196,11 @@ MENDISTRIBUSIKAN APLIKASI KE WEBSITE
 ![image](https://user-images.githubusercontent.com/62321226/79150753-7ca5ff80-7df3-11ea-8bc7-682fe1d3f237.png)
 
 2. dan akan terbuat folder dist pada folder buku-alamat tadi
+
 3. lalu Pindahkan isi folder tersebut pada folder htdocs pada Xampp, dan rename dengan buku-alamat
+
 4. lalu akses melalui browser dengan mengetikkan localhost/buku-alamat
+
 5. berikut adalah hasilnya 
 
 ![image](https://user-images.githubusercontent.com/62321226/79148773-4450f200-7df0-11ea-8bb3-401c397cb2a2.png)
